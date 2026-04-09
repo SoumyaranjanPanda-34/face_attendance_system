@@ -1,0 +1,17 @@
+<h2>📅 Attendance Report</h2>
+
+{% for a in attendance %}
+    <p>User ID: {{ a.user_id }} | {{ a.date }} | {{ a.time }}</p>
+{% endfor %}
+
+<hr>
+
+<h2>📝 Leave Report</h2>
+
+{% for l in leaves %}
+    <p>
+        User ID: {{ l.user_id }} |
+        {{ l.start_date }} to {{ l.end_date }} |
+        {{ l.status }}
+    </p>
+{% endfor %}

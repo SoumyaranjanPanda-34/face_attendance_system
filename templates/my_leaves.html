@@ -1,0 +1,9 @@
+<h2>My Leaves</h2>
+
+{% for leave in leaves %}
+    <p>
+        {{ leave.start_date }} to {{ leave.end_date }} |
+        {{ leave.reason }} |
+        {{ leave.status }}
+    </p>
+{% endfor %}

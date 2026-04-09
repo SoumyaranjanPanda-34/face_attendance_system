@@ -1,0 +1,12 @@
+<h2>All Leave Requests</h2>
+
+{% for leave in leaves %}
+    <p>
+        User ID: {{ leave.user_id }} |
+        {{ leave.start_date }} to {{ leave.end_date }} |
+        {{ leave.status }}
+
+        <a href="/approve_leave/{{ leave.id }}">Approve</a>
+        <a href="/reject_leave/{{ leave.id }}">Reject</a>
+    </p>
+{% endfor %}
